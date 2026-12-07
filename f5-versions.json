@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "sources": {
     "tmos": "K33062581 TMOS Software Release Date Information (Updated 2026-11-18)",
     "f5os_a": "K000156566 F5OS-A Software Release Date Information (Updated 2026-10-14)"
@@ -28,7 +28,7 @@
     {
       "branch": "17.5.x",
       "releases": [
-        { "version": "17.5.1.11", "type": "Critical Release (Hotfix)", "hotfix": true, "image": "BIGIP-17.5.1.11.0.61.12-ENG.iso", "released": "2026-11-18" },
+        { "version": "17.5.1.11", "type": "Critical Release (Hotfix)", "hotfix": true, "image": "Hotfix-BIGIP-17.5.1.11.0.61.12-ENG.iso", "released": "2026-11-18" },
         { "version": "17.5.1.11", "type": "Critical Release", "hotfix": false, "image": "BIGIP-17.5.1.11-0.0.12.iso", "released": "2026-10-23" },
         { "version": "17.5.1.10", "type": "Critical Release (Hotfix)", "hotfix": true, "image": "BIGIP-17.5.1.10.0.80.35-ENG.iso", "released": "2026-11-18" },
         { "version": "17.5.1.10", "type": "Critical Release (Hotfix)", "hotfix": true, "image": "Hotfix-BIGIP-17.5.1.10.0.37.35-ENG.iso", "released": "2026-10-23" },
